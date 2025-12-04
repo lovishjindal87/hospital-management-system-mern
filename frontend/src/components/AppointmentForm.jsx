@@ -60,6 +60,10 @@ const AppointmentForm = () => {
   }, []);
   const handleAppointment = async (e) => {
     e.preventDefault();
+    if (!isAuthenticated) {
+      toast.error("Please login to book an appointment");
+      return;
+    }
     try {
       const hasVisitedBool = Boolean(hasVisited);
       const { data } = await axios.post(
