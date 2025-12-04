@@ -63,11 +63,6 @@ npm install
    - Replace `<username>` and `<password>` with your credentials
    - Add database name: `/HOSPITAL?retryWrites=true&w=majority`
 
-**Example connection string:**
-```
-mongodb+srv://username:password@cluster0.xxxxx.mongodb.net/HOSPITAL?retryWrites=true&w=majority
-```
-
 ### Step 3: Set Up Cloudinary
 
 1. Create a Cloudinary account at [cloudinary.com](https://cloudinary.com/users/register/free)
